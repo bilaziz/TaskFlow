@@ -4,21 +4,36 @@ Full-stack MERN app:
 
 - `backend/` - Express + MongoDB API
 - `frontend/` - React (Vite) client
+ ---
 
-## 1) Run Locally
+## 🌐 Live Demo
 
-### Backend
+- 🔗 Frontend (Vercel): https://task-flow-nine-beta.vercel.app/ 
+- 🔗 Backend (Render): https://your-backend.onrender.com](https://taskflow-1lmm.onrender.com/  
 
-1. Go to backend folder:
+> Note: Backend may take 30–60 seconds to wake up (free tier on Render).
+
+---
+
+## Run Locally
+### 1) Start backend
+1. Open terminal:
    - `cd backend`
 2. Create env file:
-   - copy `backend/.env.example` to `backend/.env`
-3. Update values in `backend/.env`:
-   - `MONGO_URI`
-   - `JWT_SECRET`
-   - `CLIENT_URL=http://localhost:5173`
-   - `CORS_ORIGINS=http://localhost:5173`
-4. Install and run:
+   - copy `.env.example` to `.env`
+3. Install dependencies:
    - `npm install`
+4. Run backend:
    - `npm run dev`
+Backend runs on: `http://localhost:5000` (or your `PORT` value in `.env`)
+### 2) Start frontend
+1. Open another terminal:
+   - `cd frontend`
+2. Create env file:
+   - copy `.env.example` to `.env`
+3. Install dependencies:
+   - `npm install`
+4. Run frontend:
+   - `npm run dev`
+Frontend runs on: `http://localhost:5173` (or next available Vite port)
 
